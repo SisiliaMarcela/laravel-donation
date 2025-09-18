@@ -69,7 +69,7 @@
                         <span class="ms-2 text-black inter-medium">{{ auth()->user()->name }}</span>
                     </a>
                     <ul class="dropdown-menu">
-                      <li><a class="dropdown-item" href="/riwayat">Dana Record</a></li>
+                      <li><a class="dropdown-item" href="/admin/categories">Dana Record</a></li>
                       <li>
                         <form action="/logout" method="post">
                           @csrf
